@@ -1,13 +1,13 @@
+
 import { useState } from "react";
 import { Menu, X } from "lucide-react";
 
 const links = [
   "Home",
-  "About",
   "Skills",
   "Experience",
   "Projects",
-  "Eductaion",
+  "Education",
   "Contact",
 ];
 
@@ -19,31 +19,30 @@ function Navbar() {
       <a href="#home" className="logo">
         Gopal Koli<span>.</span>
       </a>
+
       <button
-      className="menu-btn"
-      onClick={()=>setOpen(!open)}
+        className="menu-btn"
+        onClick={() => setOpen(!open)}
       >
-        {open ? <X/>:<Menu />}
-        </button>
+        {open ? <X /> : <Menu />}
+      </button>
 
-        <div className={`nav-links ${open ? "active" : "" }`}>
-            {links.map((link)=>(
-                <a
-                key={link}
-                href={`${link.toLowerCase()}`}
-                onClick={()=>setOpen(false)}
-                >
-                    {link}
-                    </a>
-            ))}
-            </div>
-            <a href="#contact" className="nav-button">
-            Let's Talk
-            </a>
+      <div className={`nav-links ${open ? "active" : ""}`}>
+        {links.map((link) => (
+          <a
+            key={link}
+            href={`#${link.toLowerCase()}`}
+            onClick={() => setOpen(false)}
+          >
+            {link}
+          </a>
+        ))}
+      </div>
 
+      <a href="#contact" className="nav-button">
+        Let's Talk
+      </a>
     </nav>
-
-
   );
 }
 

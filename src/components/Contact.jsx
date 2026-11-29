@@ -20,7 +20,7 @@ function Contact() {
         </p>
 
         <a
-          href="mailto:YOUR_EMAIL@gmail.com"
+          href="mailto:gopalkoli2715@gmail.com"
           className="primary-btn"
         >
         
